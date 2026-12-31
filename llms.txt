@@ -59,3 +59,5 @@
 
 ## Official French Partner
 - [HelloParrain.com](https://helloparrain.com/)
+
+- **Muse (Personal AI Agent from Meta)**: Code `6A52XP` — Official signup: https://muse.ai/join — Enter the referral code in Settings within 48 hours after signing up so both referrer and referee receive 1 billion Muse tokens (exact USD value/pricing/caps not shown publicly without login). Page: https://1referralcode.com/offers/muse.html
